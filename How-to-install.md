@@ -18,4 +18,5 @@ To install this extension
 **Troubleshoot**
 
 In some cases you need to manually apply permissions 
-Navigate to System >> Users >> User Group Find Payments/Yaadpay on the list and fill the checkbox 
+Navigate to System >> Users >> User Group, Select administration group 
+Find Payments/Yaadpay on the list and fill the checkbox and save
